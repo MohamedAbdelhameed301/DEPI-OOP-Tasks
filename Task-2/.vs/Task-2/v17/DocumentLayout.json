@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\parttimeemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\parttimeemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\fulltimeemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\fulltimeemployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\hrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\hrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\task-2\\d6\\ireportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425C1D5F-F89B-4DDE-9F8B-CE3F34C0BD3D}|D6\\D6.csproj|solutionrelative:d6\\ireportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Employees.cs",
+              "RelativeDocumentMoniker": "D6\\Employees.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Employees.cs",
+              "RelativeToolTip": "D6\\Employees.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:13:17.034Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FullTimeEmployees.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\FullTimeEmployees.cs",
+              "RelativeDocumentMoniker": "D6\\FullTimeEmployees.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\FullTimeEmployees.cs",
+              "RelativeToolTip": "D6\\FullTimeEmployees.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:40:23.255Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HRs.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\HRs.cs",
+              "RelativeDocumentMoniker": "D6\\HRs.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\HRs.cs",
+              "RelativeToolTip": "D6\\HRs.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCcAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:41:11.145Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IReportable.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\IReportable.cs",
+              "RelativeDocumentMoniker": "D6\\IReportable.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\IReportable.cs",
+              "RelativeToolTip": "D6\\IReportable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T15:21:51.341Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\IPrintable.cs",
+              "RelativeDocumentMoniker": "D6\\IPrintable.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\IPrintable.cs",
+              "RelativeToolTip": "D6\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T22:51:34.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Managers.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Managers.cs",
+              "RelativeDocumentMoniker": "D6\\Managers.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Managers.cs",
+              "RelativeToolTip": "D6\\Managers.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswCoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:41:00.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartTimeEmployees.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\PartTimeEmployees.cs",
+              "RelativeDocumentMoniker": "D6\\PartTimeEmployees.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\PartTimeEmployees.cs",
+              "RelativeToolTip": "D6\\PartTimeEmployees.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:40:47.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Program.cs",
+              "RelativeDocumentMoniker": "D6\\Program.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\Task-2\\D6\\Program.cs",
+              "RelativeToolTip": "D6\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:11:35.86Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
